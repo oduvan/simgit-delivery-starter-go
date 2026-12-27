@@ -1,0 +1,4 @@
+{
+  // Otherwise VS Code can start a city a second time while it begins, and the debugger would look for the first one.
+  "terminal.integrated.environmentChangesRelaunch": false
+}
