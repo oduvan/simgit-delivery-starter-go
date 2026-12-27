@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Local run",
+      "detail": "A new city on this machine, with its page in the browser",
+      "type": "shell",
+      "command": "delivery run main.go --new --open",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "A city that waits for the debugger",
+      "detail": "Started by F5. The city goes on when the program runs, and waits when it stops at a line",
+      "type": "shell",
+      "command": "delivery run main.go --new --open --debug",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "delivery",
+        "pattern": { "regexp": "^$", "file": 1, "location": 2, "message": 3 },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "^Local run",
+          "endsPattern": "^(The values are in|The file) \\.delivery"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "My program in a local run",
+      "type": "go",
+      "request": "launch",
+      "mode": "debug",
+      "program": "${workspaceFolder}",
+      "envFile": "${workspaceFolder}/.delivery/debug.env",
+      "console": "integratedTerminal",
+      "preLaunchTask": "A city that waits for the debugger"
+    }
+  ]
+}

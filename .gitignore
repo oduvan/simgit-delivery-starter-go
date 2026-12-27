@@ -1,0 +1,5 @@
+# What your machine makes for itself
+.delivery/
+/company
+*.exe
+__debug_bin*
